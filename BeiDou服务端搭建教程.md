@@ -1,6 +1,6 @@
 # BeiDou教程
 
-> 本教程仅针对想要参与BeiDou项目开发的同学，如果你只是想部署并使用BeiDou，只需要访问 https://github.com/SleepNap/BeiDou/releases 下载最新的版本。先手动启动MySQL数据库，然后解压下载好的服务端，双击bat文件运行即可。无需额外操作，BeiDou首次启动会自动初始化数据库，该过程可能会花费几分钟时间，后续再次启动则不会重复初始化了。服务端启动后，可以根据提示访问 http://127.0.0.1:8686/ 进入BeiDou管理后台，默认用户名和密码都是admin。
+> 本教程仅针对想要参与BeiDou项目开发的同学，如果你只是想部署并使用BeiDou，只需要访问 https://github.com/BeiDouMS/BeiDou-Server/releases 下载最新的版本。先手动启动MySQL数据库，然后解压下载好的服务端，双击bat文件运行即可。无需额外操作，BeiDou首次启动会自动初始化数据库，该过程可能会花费几分钟时间，后续再次启动则不会重复初始化了。服务端启动后，可以根据提示访问 http://127.0.0.1:8686/ 进入BeiDou管理后台，默认用户名和密码都是admin。
 
 ## 项目背景
 
@@ -31,7 +31,7 @@
 
 ## 安装开发工具
 
-> 如果你已经完成了第一步，能访问到BeiDou项目主页：https://github.com/SleepNap/BeiDou 在项目主页下的ReadMe中介绍了开发环境需要安装的工具，请按照ReadMe中的指示先行安装。
+> 如果你已经完成了第一步，能访问到BeiDou项目主页：https://github.com/BeiDouMS/BeiDou-Server 在项目主页下的ReadMe中介绍了开发环境需要安装的工具，请按照ReadMe中的指示先行安装。
 
 ## Fork并Clone项目
 
