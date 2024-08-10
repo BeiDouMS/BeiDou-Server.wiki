@@ -44,6 +44,8 @@
 >  点击Edit Confirations创建一个启动配置，在左上角点击+号，选择Spring Boot创建了一个Spring Boot的启动配置。Name自取，module选择gms-server，Main class选择org.gms.ServerApplication。点击Modify options，选择Working directory为gms-server目录。自此配置完毕，通过点击运行按钮即可启动服务端开发环境。
 >  由于本项目是前后端分离的，配置好gms-server后，还需要配置gms-ui。在gms-ui目录下，执行 **yarn install** 安装依赖。依赖安装完成后，执行 **yarn dev** 启动前端开发环境。
 
+> 如果用我的mysql启停工具，一定要修改配置为mysql-8.0.37-winx64，因为默认是mysql-5.7.44-winx64
+
 ## 进行Pull Request
 
 > 当你完成了代码更改并提交后，你的代码会上传到你自己Fork的项目仓库中。访问到你的项目仓库，在上方会有一个Pull Request的tab页，点击New Pull Request。选择好要合入的分支（按默认的即可），点击Create Pull Request，就提交了PR。PR提交后，项目维护者会收到你的PR，并进行代码审查，如果代码审查通过，那么你的代码就会被合并到主分支中。
