@@ -25,3 +25,9 @@
 * 北斗服务端能被局域网访问
 
 * 北斗客户端启动时所填的服务器IP为宿主机的局域网IP
+
+# 提示缺少dll
+
+<img src="https://github.com/user-attachments/assets/994a627c-feed-4548-9c0b-386540fe4627" width="400">
+
+请自行下载`DirectX修复工具`进行修复
