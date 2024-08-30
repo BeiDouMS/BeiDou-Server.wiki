@@ -1,6 +1,8 @@
 # 虚拟机选择
 
-建议采用Parallels Desktop
+目前测试成功的虚拟机（待补充）：
+
+* Parallels Desktop
 
 # 设置主程序兼容性
 
