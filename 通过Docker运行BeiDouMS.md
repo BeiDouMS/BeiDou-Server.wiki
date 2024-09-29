@@ -1,8 +1,25 @@
-# 在 Ubuntu 上运行 Dockerfile
+# 概述
+BeiDouMS支持通过Docker来进行部署，相关的内容都放在BeiDou-Server/gms-server/docker目录下：
+* Dockerfile - 用于构建BeiDouMS服务端
+* Dockerfile-ui - 用于构建BeiDouMS网页端
+* docker-compose.yml - 用于管理BeiDouMS相关容器以及数据库
+* application.yml - 游戏服务器的相关配置 **_（请不要与resources目录下的配置文件混淆）_**
+
+# 先决条件
+已安装 Docker && Docker compose
+* [如何安装Docker](https://docs.docker.com/engine/install/)
+* [如何安装Docker-compose](https://docs.docker.com/compose/install/)
+
+你可以通过上述官方教程查询如何在各个不同的操作系统进行安装。
+
+除此之外，BeiDouMS还提供了一个基于 _Ubuntu 18.04_ 进行部署的详细示例教程。
+
+# 在 Ubuntu 上运行 BeiDouMS
+
+> [!Important]
+> 如果你在部署过程中遇到了网络连接失败的相关问题，请自行查阅解决
 
 ## 步骤 1: 安装 Docker
-
-测试环境：Ubuntu18.04
 
 
 ```bash
@@ -41,6 +58,10 @@ sudo apt update
 
 # 安装 Docker CE
 sudo apt install docker-ce
+
+# 验证安装结果
+sudo docker version
+sudo docker compose version
 ```
 ## 步骤 2: 启动 Docker
 ``` bash
@@ -52,14 +73,17 @@ sudo systemctl enable docker
 ```
 ## 步骤 3: 编译 Docker 镜像
 ``` bash
+# 确保自己在gms-server/docker目录下
 # 编译 Docker 镜像
 sudo docker compose create
+
 # 列出所有docker容器
 sudo docker ps -a
 ```
 ## 步骤 4: 运行 Docker 容器
 最后，使用以下命令运行北斗项目：
 ``` bash
+# 确保自己在gms-server/docker目录下
 # 启动数据库
 sudo docker start database
 # 启动服务端
