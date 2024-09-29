@@ -1,4 +1,4 @@
-# 在 Ubuntu 中通过Docker运行BeiDouMS
+# 在 Ubuntu 上运行 Dockerfile
 
 ## 步骤 1: 安装 Docker
 
@@ -41,14 +41,12 @@ sudo apt update
 
 # 安装 Docker CE
 sudo apt install docker-ce
-
-
+```
 ## 步骤 2: 启动 Docker
 ``` bash
 # 启动 Docker
 sudo systemctl start docker
-```
-``` bash
+
 # 设置 Docker 开机自启
 sudo systemctl enable docker
 ```
