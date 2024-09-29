@@ -61,8 +61,8 @@ sudo docker ps -a
 最后，使用以下命令运行北斗项目：
 ``` bash
 # 启动数据库
-sudo docker run database
+sudo docker start database
 # 启动服务端
-sudo docker run docker-maplestory
+sudo docker start docker-maplestory
 # 启动后台管理web
-sudo docker run docker-ui
+sudo docker start docker-ui
