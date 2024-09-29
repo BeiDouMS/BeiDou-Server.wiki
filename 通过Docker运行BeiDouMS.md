@@ -47,7 +47,8 @@ sudo apt install docker-ce
 ``` bash
 # 启动 Docker
 sudo systemctl start docker
-
+```
+``` bas
 # 设置 Docker 开机自启
 sudo systemctl enable docker
 ```
