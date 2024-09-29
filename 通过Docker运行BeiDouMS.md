@@ -63,6 +63,6 @@ sudo docker ps -a
 # 启动数据库
 sudo docker start database
 # 启动服务端
-sudo docker start docker-maplestory
+sudo docker start beidou-server
 # 启动后台管理web
-sudo docker start docker-ui
+sudo docker start beidou-ui
