@@ -1,5 +1,8 @@
 # 概述
-BeiDouMS支持通过Docker来进行部署，相关的内容都放在BeiDou-Server/gms-server/docker目录下：
+BeiDouMS支持通过Docker来进行部署，相关的内容都放在~~BeiDou-Server/gms-server/docker~~目录下：
+
+**迁移至 [BeiDou-docker](https://github.com/BeiDouMS/BeiDou-docker)**
+
 * Dockerfile - 用于构建BeiDouMS服务端
 * Dockerfile-ui - 用于构建BeiDouMS网页端
 * docker-compose.yml - 用于管理BeiDouMS相关容器以及数据库
